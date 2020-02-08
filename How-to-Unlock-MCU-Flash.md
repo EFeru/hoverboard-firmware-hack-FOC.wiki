@@ -15,7 +15,7 @@ This wiki page explains how to unlock the flash of an STM32 or a GD32 to allow r
 
 ![unlock2](https://raw.githubusercontent.com/EmanuelFeru/hoverboard-firmware-hack-FOC/master/docs/pictures/unlock_mcu_2.png)
 
-* Step 6: Select Disable in Read Out Protection drop-down menu and click Apply
+* Step 6: Select **Disable** in Read Out Protection drop-down menu and click Apply
 
 ![unlock3](https://raw.githubusercontent.com/EmanuelFeru/hoverboard-firmware-hack-FOC/master/docs/pictures/unlock_mcu_3.png)
 
@@ -23,7 +23,8 @@ This wiki page explains how to unlock the flash of an STM32 or a GD32 to allow r
 
 ![unlock4](https://raw.githubusercontent.com/EmanuelFeru/hoverboard-firmware-hack-FOC/master/docs/pictures/unlock_mcu_4.png)
 
-* Step 8:  If you see the window above, then you have successfully unlocked your MCU. You can now flash the MCU. 
+* Step 8: If you see the window above, then you have successfully unlocked your MCU. You can now flash the MCU.
+
 
 # Method 2: Using Ubuntu
 
