@@ -30,7 +30,7 @@ If you get funny, unexpected behavior from your board after flashing (see this [
 * Step 1: Lock the GD32 following the Steps above in reverse order
 * Step 2: Unlock the GD32 as described above, however at Step 6, check all the boxes for `User configuration option bytes`
 * Step 3: Click `OK` if you get any error/warning.
-* Step 4: Flash the firmware and try
+* Step 4: Flash the firmware
 
 # Method 2: Using Ubuntu/Linux
 
