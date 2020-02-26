@@ -32,7 +32,7 @@ If you get funny, unexpected behavior from your board after flashing (see this [
 * Step 3: Click `OK` if you get any error/warning.
 * Step 4: Flash the firmware and try
 
-# Method 2: Using Ubuntu
+# Method 2: Using Ubuntu/Linux
 
 * Step 1: Install the [ST-Flash Utility](https://github.com/texane/stlink)
 * Step 2: Install [OpenOCD](https://zoomadmin.com/HowToInstall/UbuntuPackage/openocd)
