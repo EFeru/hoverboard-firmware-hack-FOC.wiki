@@ -8,7 +8,7 @@
 
 
 # Configuration:
-* If you use a joystick as input, enable **ADC1_MID_POT** and **ADC1_MID_POT** in config.h
+* If you use a joystick as input, enable **ADC1_MID_POT** and **ADC2_MID_POT** in config.h
 
 # Manual Calibration:
 * Connect FTDI to right sensor cable to read USART DEBUG values
