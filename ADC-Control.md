@@ -36,7 +36,7 @@ An alternative to bypass those limits is to change **FLASH_WRITE_KEY** in config
 # Extra Features
 ## Setup current and speed limit:
 * press the power button for more than 5 sec and immediately after the beep sound press one more time shortly
-* move and hold the pots to a desired limit position for Current and Speed
+* move and hold the pots to a desired limit position for Current and Speed ( Maximum being the values you have put in config.h )
 * press the power button to confirm or wait for the 10 sec timeout
 
 ## Support of extra buttons:
