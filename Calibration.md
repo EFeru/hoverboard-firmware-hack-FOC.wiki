@@ -22,7 +22,7 @@ It also identifies the type of input and checks if it can be protected (ADC only
 * Release potis to the resting position
 * Press the power button to confirm or wait for the 20 sec timeout
 
-If you haven't moved one of the inputs, it's floating or grounded, it will be identified as inactive and ignored.<br />
+If you haven't moved one of the inputs, if it's floating or is grounded, it will be identified as inactive and ignored.<br />
 If min and mid values are close, the inputs will be identified as normal potis.<br />
 Otherwise the inputs will be identified as middle resting potis.<br />
 
