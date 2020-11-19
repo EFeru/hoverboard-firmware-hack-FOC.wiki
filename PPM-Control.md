@@ -8,7 +8,7 @@ Default number of channels for PPM in config.h is 6.
 ## Troubleshooting:
 
 If the board is beeping
-* Please check the number of channels, even if you transmitter only handles 6 channels, you receiver might transmit more channels
+* Check the number of channels, even if you transmitter only handles 6 channels, you receiver might transmit more channels
 * Make sure you enabled PPM on your transmitter
 
 ⚠ Red wire from sensor cable delivers 15v !!!
