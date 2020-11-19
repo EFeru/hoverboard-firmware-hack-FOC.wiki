@@ -7,7 +7,7 @@ This variant can be used with potentiometers or hall sensors.
 
 ⚠ Use 3.3v from programming port or a voltage regulator, don’t use red wire it delivers 15v
 
-Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Calibration) procedure. 
+Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Calibration) for better control. 
 
 ## Support of extra buttons:
 Uncomment #define **SUPPORT_BUTTONS_RIGHT** to use right sensor board cable for button inputs. Disable DEBUG_SERIAL_USART3!
