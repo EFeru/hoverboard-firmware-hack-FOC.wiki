@@ -1,5 +1,5 @@
-This variant can be used with Flysky RC Receivers compatible with IBUS protocol.
-As PPM, it will send all channels on a single wire, but using a USART frame and checksum. This is the most reliable variant for RC control.
+This variant can be used with Flysky RC Receivers compatible with IBUS protocol.<br />
+It will send all channels on a single wire like PPM, but is more reliable as it's using a USART frame and checksum.<br />
 Default number of channels for IBUS in config.h is 14.
 
 ## Wiring:
