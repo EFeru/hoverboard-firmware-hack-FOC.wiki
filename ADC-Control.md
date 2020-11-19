@@ -7,7 +7,7 @@ This variant can be used with potentiometers or hall sensors.
 
 ⚠ Use 3.3v from programming port or a voltage regulator, don’t use red wire it delivers 15v
 
-[Calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Calibration)
+Proceed with calibration [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Calibration) procedure. 
 
 # Extra Features
 ## Setup current and speed limit:
