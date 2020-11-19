@@ -11,4 +11,5 @@ If the board is beeping
 * Please check the number of channels, even if you transmitter only handles 6 channels, you receiver might transmit more channels
 * Make sure you enabled PPM on your transmitter
 
-⚠ Use 3.3v from programming port or a voltage regulator, don’t use red wire it delivers 15v
+⚠ Red wire from sensor cable delivers 15v !!!
+Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
