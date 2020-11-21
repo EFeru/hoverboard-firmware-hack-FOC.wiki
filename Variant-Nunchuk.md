@@ -1,7 +1,7 @@
 This variant can be used with Wii Nunchuk (not the Wiimote).
 
 ## Wiring:
-* Connect blue wire to SCL and green wire to SDA. Those are the wires from right sensor board cable.
+* Connect blue wire to SCL and green wire to SDA on right sensor board cable(shorter)
 * 100k Pull up resistors connected to 3.3v are recommended to prevent issues when nunchuk is disconnected
 
 |SCL|--|3.3v|
