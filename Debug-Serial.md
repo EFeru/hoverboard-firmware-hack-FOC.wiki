@@ -1,4 +1,4 @@
-Debug Serial will allow you to get information from the board as Human readable ASCII output.
+Debug Serial will allow you to get information from the board as Human readable ASCII output.<br />
 It can be used to:
 * Calibrate the battery voltage reading
 * Calibrate the temperature reading
