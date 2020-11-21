@@ -5,7 +5,6 @@ The example [Arduino sketch](https://github.com/EmanuelFeru/hoverboard-firmware-
 * Connect blue wire to RX, green wire to TX and black wire to GND of Arduino on right sensor cable(shorter)
 
 ⚠ Red wire from sensor cable delivers 15v !!!
-Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
 
 ## Calibration:
 Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Calibration) for better control if you use input devices(e.g. Joystick or Throttle handle) on the Arduino.  
