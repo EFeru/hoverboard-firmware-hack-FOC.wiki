@@ -6,7 +6,7 @@ This variant can be used with Pulse Width Modulation RC Receivers.
 
 ## Troubleshooting:
 If the board is beeping:
-* Make sure you are using the sensor cable(left or right) you selected in config.h
+* Make sure you are using the sensor cable(left or right) selected in config.h
 
 ⚠ Red wire from sensor cable delivers 15v !!!
 Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
