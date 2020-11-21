@@ -9,7 +9,7 @@ Debug Serial will allow you to get information from the board as Human readable 
 
 ⚠ Red wire from sensor cable delivers 15v !!!
 
-## Output
+## Output:
 
 Use a serial terminal/monitor to read the output at 38400 baudrate.<br />
  DEBUG_SERIAL_ASCII output is:
