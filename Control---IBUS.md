@@ -10,7 +10,7 @@ Default number of channels for IBUS in config.h is 14.
 If the board is beeping
 * Check the number of channels, even if you transmitter only handles 6 channels, you receiver might transmit more channels
 * Make sure you enabled PPM on your transmitter
-* Make sure you are using the sensor cable(left or right) you selected in config.h
+* Make sure you are using the sensor cable(left or right) selected in config.h
 * On some boards the wire colors might differ, try the blue wire
 
 ⚠ Red wire from sensor cable delivers 15v !!!
