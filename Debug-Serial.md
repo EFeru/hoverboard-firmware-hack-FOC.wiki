@@ -13,7 +13,7 @@ Debug Serial will allow you to get information from the board as Human readable 
 
 Use a serial terminal/monitor to read the output at 38400 baudrate.<br />
  DEBUG_SERIAL_ASCII output is:
-`1:345 2:1337 3:0 4:0 5:0 6:0 7:0 8:0\r\n`
+`1:345 2:1337 3:0 4:0 5:0 6:0 7:0 8:0\n`
 
 |Position|Ouput|
 |---|---|
