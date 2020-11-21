@@ -1,5 +1,5 @@
 Most of the Hoverboard mainboards use a 10S2P LIPO Batteries (36v Nominal - 42v Charged ).<br />
-If you want to use a battery with less or more cells in parallel, change BAT_CELLS parameter in config.h (10 by default).
+If you want to use a battery with less or more cells in parallel, change BAT_CELLS parameter in config.h (10 by default).<br />
 Batteries up to 12S have been used safely in the community, but do it at your own risk.
 
 
