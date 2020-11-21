@@ -3,7 +3,7 @@ As opposed to PWM, it will send all channels on a single wire one after the othe
 Default number of channels for PPM in config.h is 6.
 
 ## Wiring:
-* Connect green wire to your receiver. By default, PPM variant is using right sensor cable(shorter) to minimize noise
+* Connect green wire to your receiver on right sensor cable(shorter)
 
 ⚠ Red wire from sensor cable delivers 15v !!!
 Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
