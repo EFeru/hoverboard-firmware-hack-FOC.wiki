@@ -3,7 +3,7 @@ If you want to use a battery with less or more cells in parallel, change BAT_CEL
 Batteries up to 12S have been used safely in the community, but do it at your own risk.
 
 
-## Battery level low alerts
+## Battery level low alerts:
 |Level|Single Cell Voltage|Beeps|Sideboard Led|
 |---|---|---|---|
 |LVL5|3.9v||Green blink|
