@@ -5,6 +5,9 @@ Default number of channels for IBUS in config.h is 14.
 ## Wiring:
 * Connect green wire to IBUS port of your receiver. By default, IBUS variant is using right sensor cable(shorter)
 
+⚠ Red wire from sensor cable delivers 15v !!!
+Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
+
 ## Troubleshooting:
 
 If the board is beeping
@@ -12,6 +15,3 @@ If the board is beeping
 * Make sure you enabled PPM on your transmitter
 * Make sure you are using the sensor cable(left or right) selected in config.h
 * On some boards the wire colors might differ, try the blue wire
-
-⚠ Red wire from sensor cable delivers 15v !!!
-Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
