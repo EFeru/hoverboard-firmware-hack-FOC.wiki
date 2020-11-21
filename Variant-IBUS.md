@@ -3,7 +3,7 @@ It will send all channels on a single wire like PPM, but is more reliable as it 
 Default number of channels for IBUS in config.h is 14.
 
 ## Wiring:
-* Connect green wire to IBUS port of your receiver. By default, IBUS variant is using right sensor cable(shorter)
+* Connect green wire to IBUS port of your receiver on right sensor cable(shorter)
 
 ⚠ Red wire from sensor cable delivers 15v !!!
 Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
