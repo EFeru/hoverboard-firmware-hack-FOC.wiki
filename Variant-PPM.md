@@ -1,6 +1,6 @@
 This variant can be used with PPM-SUM RC Receivers.
 As opposed to PWM, it will send all channels on a single wire one after the other.
-Default number of channels for PPM in config.h is 6.
+Default number of channels for PPM in config.h is 6 (Successfully tested Flysky fs-i6ab receiver with 8 channels).
 
 ## Wiring:
 * Connect green wire to your receiver on right sensor cable(shorter)
