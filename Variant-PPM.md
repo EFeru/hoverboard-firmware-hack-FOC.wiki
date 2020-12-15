@@ -11,6 +11,10 @@ Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulato
 ## Calibration:
 Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Calibration) for better control.  
 
+## Transmitter configuration:
+* Enable PPM 
+* Assign desired joystick to channel 1(steering) and channel 2(throttle)
+
 ## Troubleshooting:
 
 If the board is beeping
