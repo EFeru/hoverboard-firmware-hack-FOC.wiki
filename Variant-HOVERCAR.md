@@ -9,3 +9,63 @@
 <p align="center">
 <img width="800" src="https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/master/docs/pictures/wiki_hovercar/hovercar_rc.png">
 </p>
+
+# Components:
+- Hoverboard
+
+- Spare Mainboard Kit:
+https://s.click.aliexpress.com/e/_dUoKbLT
+
+- Kettler Kettcar Daytona Air:
+https://bit.ly/2JKZMdp<br/>
+Other models from here can also fit:
+https://intl.toys.kettler.net/en/produkte/katalog/n/0/kettcar-1/0/0.html
+
+- ST Link  V2 Programmer:
+https://www.banggood.com/custlink/3KKmMaNnvR
+
+- 2 x Pedals: 
+https://www.banggood.com/custlink/mmG32e8i46<br/>
+https://www.banggood.com/custlink/DKK326ISBM<br/>
+or<br/>
+https://bit.ly/34iTZoL<br/>
+https://www.banggood.com/custlink/vGGmMa4kjb<br/>
+https://www.banggood.com/custlink/mKDDka4kjf<br/>
+
+
+- Front LEDs:
+https://www.banggood.com/custlink/G3mKMo0qBd<br/>
+https://www.banggood.com/custlink/3KKmqa0qec
+
+- Other possible front LEDs:
+https://www.banggood.com/custlink/KmKGzoB2BP<br/>
+https://www.banggood.com/custlink/KKKGzOezBi
+
+- Wires:
+https://www.banggood.com/custlink/vD3Dqo6wtz
+
+- Connectors: 
+https://www.banggood.com/custlink/vDKDqLe2gU<br/>
+https://www.banggood.com/custlink/Dvm32agzB7
+
+- M5 Bolts and Nuts:
+https://www.banggood.com/custlink/Kvvm2AIwdp<br/>
+https://www.banggood.com/custlink/mDvmza4fPF
+
+- Plywood: can be found in the local hardware stores.
+
+### Optional
+
+- DC-DC converter LM2596HV:
+https://s.click.aliexpress.com/e/_ATlz43
+
+- Servo min. 25kg:
+https://www.banggood.com/custlink/vvDdP7tGZ2
+
+- RC transmitter<br/>
+Flysky i6S: https://www.banggood.com/custlink/3KvdPnfDPc <br/>
+Flysky i6X: https://www.banggood.com/custlink/KmDy5swKPD
+
+- RC receiver:<br/>
+Flysky FS-iA6B: https://www.banggood.com/custlink/KD3RFswKcT
+
