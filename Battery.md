@@ -25,7 +25,7 @@ Battery voltage has to be calibrated to have a more accurate reading
 ## Troubleshooting:
 If the board is beeping
 * Make sure you have updated the number of cells in config.h if you use a battery with less parallel cells
-* With a battery of low quality/health, pulling a lot of current will result in a big battery voltage drop
+* With a battery of low quality/health, pulling a lot of current will result in a big battery voltage drop and can lead the board to turn off
 
 If the board shuts down and won't restart
 * The battery BMS will shut the power off if too much current is being drawn
