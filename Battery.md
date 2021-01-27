@@ -29,7 +29,7 @@ If the board is beeping
 
 If the board shuts down and won't restart
 * The battery BMS will shut the power off if too much current is being drawn
-* The battery BMS will shut the power off if battery is fulling charged and too much current is flowing back (regenerative braking)
+* The battery BMS will shut the power off if battery is fully charged and too much current is flowing back (regenerative braking)
 
 You will have to unplug the battery and plug it again.
 
