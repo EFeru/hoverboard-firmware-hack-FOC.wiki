@@ -1,3 +1,5 @@
+Input Calibration is required to identify the type of inputs you are using (normal pot, mid-resting pot), and the range of your inputs.
+
 # Manual Calibration:
 
 Setting the type of input:
