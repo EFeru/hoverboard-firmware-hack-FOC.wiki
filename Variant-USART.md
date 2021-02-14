@@ -12,6 +12,6 @@ Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-ha
 ## Troubleshooting:
 
 If the board is beeping
-* Make sure the baud rate is 38400
+* Make sure the baud rate is 115200
 * Make sure you are using the sensor cable(left=USART2 or right=USART3) selected in config.h
 * On some boards the wire colors might differ, try switching blue and green wires
