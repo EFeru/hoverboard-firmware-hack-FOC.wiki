@@ -1,5 +1,5 @@
 ## Mainboard
-This firmware is only compatible with Single Mainboards, for split boards, check following [Firmware](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2)
+This firmware is only compatible with Single Mainboards, for split boards please check following [Firmware](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2)
 
 ## Chip
 This firmware is compatible with STM32F103RCT6 and GD32F103RCT6.
