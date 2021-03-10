@@ -2,7 +2,7 @@
 This firmware is only compatible with Single Mainboards, for split boards please check following [Firmware](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2)
 
 ## Chip
-This firmware is compatible with STM32F103RCT6 and GD32F103RCT6.
+This firmware is compatible with STM32F103RCT6 and GD32F103RCT6.<br>
 For AT32F403RCT6 or AT32F413RCT7 chips please check following [Firmware](https://github.com/cloidnerux/hoverboard-firmware-hack) 
 
 ## Pin Mapping
