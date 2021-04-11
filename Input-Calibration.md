@@ -42,7 +42,7 @@ Limits Input2: TYP:1 MIN:1115 MID:1015 MAX:2633
 -- Motors enabled --
 ```
 In this example:
-* Input1 was ignored has it was not connected or wasn't moved
+* Input1 was ignored as it was not connected or wasn't moved
 * Input2 was identified as a normal pot (pedal or throttle handle), and the minimum value is high enough to detect a floating input pulled to ground
 
 
