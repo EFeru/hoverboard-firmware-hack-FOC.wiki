@@ -1,5 +1,6 @@
 * [Firmware compatibility](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility)
 * [How to Unlock MCU Flash](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/How-to-Unlock-MCU-Flash)
+* [Compiling and Flashing the firmware](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Compiling-and-flashing-the-firmware)
 * [Variants](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Variants)
   * [ADC](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Variant-ADC)
   * [USART](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Variant-USART)
