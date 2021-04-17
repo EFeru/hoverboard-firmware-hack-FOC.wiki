@@ -12,4 +12,4 @@ Use 3.3v from programming port or a voltage regulator.
 Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Calibration) for better control.
 
 ## Troubleshooting:
-If wheels are not spinning or you hear ADC Timeout beeps([Diagnostics](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)), make sure you have done proper calibration.
+If wheels are not spinning or the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)), make sure you have done proper calibration.
