@@ -18,7 +18,7 @@ Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-ha
 
 ## Troubleshooting:
 
-If the board is beeping
+If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
 * Check the number of channels, even if you transmitter only handles 6 channels, you receiver might transmit more channels
 * Make sure you enabled IBUS on your transmitter, on some models it is activated together with PPM
 * Make sure you are using the sensor cable(left or right) selected in config.h
