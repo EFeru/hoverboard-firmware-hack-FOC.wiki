@@ -18,7 +18,7 @@ Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-ha
 
 ## Troubleshooting:
 
-If the board is beeping
+If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
 * On some boards the wire colors might differ, try switching blue and green cable
 * Keep cable short, use shielded cable, use ferrits, stabilize voltage in nunchuk
 
