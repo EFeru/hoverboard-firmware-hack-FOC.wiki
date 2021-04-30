@@ -16,3 +16,4 @@ Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-ha
 ## Troubleshooting:
 If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
 * Make sure you are using the sensor cable(left or right) selected in config.h
+* PWM is highly prone to noise, keep cables short, use shielded cable, use ferrites, stabilize voltage
