@@ -55,3 +55,4 @@ If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hac
 * Make sure the baud rate is 115200
 * Make sure you are using the sensor cable(left=USART2 or right=USART3) selected in config.h
 * On some boards the wire colors might differ, try switching blue and green wires
+* Your Arduino TX might not be working, you can verify that by trying with and FTDI and the Web tool to confirm the mainboard/firmware confirmation is not the issue 
