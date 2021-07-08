@@ -25,7 +25,7 @@ Battery voltage has to be calibrated to have a more accurate reading, for this y
 ## Troubleshooting:
 If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
 * Make sure you have updated the number of cells in [config.h](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/master/Inc/config.h) if you use a battery with less cells in series
-* With a battery of low quality/bad health, pulling a lot of current will result in a big battery voltage drop and can lead the board to turn off
+* With a battery of low quality/bad health, pulling a lot of current will result in a big battery voltage drop and can lead the board to turn off. You can use a better battery or several batteries in parallel.
 
 If the board shuts down and won't restart
 * The battery BMS will shut the power off if too much current is being drawn
