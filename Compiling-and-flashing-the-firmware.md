@@ -4,7 +4,7 @@ If you have never flashed your sideboard before, the MCU is probably locked. To 
 
 Do not power the mainboard from the 3.3V of your programmer! This has already killed multiple mainboards.
 
-Make sure you hold the powerbutton or connect a jumper to the power button pins while flashing the firmware, as the STM might release the power latch and switches itself off during flashing. Battery > 36V have to be connected while flashing.
+Make sure you hold the power button while flashing the firmware, as the STM might release the power latch and switches itself off during flashing. Battery > 36V have to be connected while flashing.
 
 To build and flash choose one of the following methods:
 
