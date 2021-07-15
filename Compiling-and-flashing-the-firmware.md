@@ -15,7 +15,7 @@ To build and flash choose one of the following methods:
 - Install [Vscode](https://code.visualstudio.com/download)
 - Install [Platformio](https://platformio.org/platformio-ide)
 - open the folder in Vscode
-- press the 'PlatformIO:Build' or the 'PlatformIO:Upload' button (bottom left in vscode).
+- press the 'PlatformIO:Upload' button (bottom left in vscode) to build and upload the firmwware.
 
 ### Method 2: Using Keil uVision
 
