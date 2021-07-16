@@ -32,7 +32,7 @@ If you get funny, unexpected behavior from your board after flashing (see this [
 * Step 3: Click `OK` if you get any error/warning.
 * Step 4: Flash the firmware
 
-You can also try to check WDG_SW in option bytes.
+[Video](https://youtu.be/Ow7Ydd3a66c)
 
 # Method 2: Using Ubuntu/Linux
 
