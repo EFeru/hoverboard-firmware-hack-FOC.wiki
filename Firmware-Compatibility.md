@@ -4,9 +4,12 @@ This firmware is only compatible with Single Mainboards with STM32F103RCT6 and G
 ![](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/master/docs/pictures/mainboard_pinout.png)
 
 ## Split Boards
-For split boards please check following [Firmware](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2).<br>
+For split boards with a STM32F130C8 or GD32F130C8 chip, please check following [Firmware](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2).<br>
 
 ![](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2/blob/master/Hardware_Overview_small.png)
+
+For split boards with a GD32F130K6 chip, please check on progress on following [repository](https://github.com/JRomainG/GD32F130K6-hoverboard-hack).<br>
+![](https://github.com/JRomainG/GD32F130K6-hoverboard-hack/blob/master/images/sideboard.jpg)
 
 ## Artery boards
 For boards with AT32F403RCT6 or AT32F413RCT7 chips, please check following [Firmware](https://github.com/cloidnerux/hoverboard-firmware-hack).<br>
