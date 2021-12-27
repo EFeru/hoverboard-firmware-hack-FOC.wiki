@@ -29,10 +29,10 @@ If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hac
 * [Calibrate the battery voltage](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery#calibration)
 * With a battery of low quality/bad health, pulling a lot of current will result in a big battery voltage drop and trigger battery low alert
 
-If the board turns off with the tune:
+If the board turns off with the melody:
 * With a battery of low quality/bad health, pulling a lot of current will result in a big battery voltage drop and can lead the board to turn off. You can use a better battery or several batteries in parallel. Adjusting the [battery levels](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery/_edit#battery-level-low-alerts) can help but going too low can be risky for your battery.
 
-If the board turns off without the tune:
+If the board turns off without the melody:
 * The battery BMS will shut the power off if too much current is being drawn
 * The battery BMS will shut the power off if battery is fully charged and too much current is flowing back (regenerative braking)
 You will have to unplug the battery and plug it again.
