@@ -25,4 +25,4 @@ If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hac
 * Make sure you use the PPM port on your receiver
 * Make sure you are using the sensor cable(left or right) selected in config.h
 * On some boards the wire colors might differ, try the blue wire
-* You might might have a defective input, because of a fried resistor or MCU pin (e.g. [issue](https://github.com/EFeru/hoverboard-firmware-hack-FOC/issues/244)), you can configure the firmware to work on the other cable
+* You might have a defective input, because of a fried resistor or MCU pin (e.g. [issue](https://github.com/EFeru/hoverboard-firmware-hack-FOC/issues/244)), you can configure the firmware to work on the other cable
