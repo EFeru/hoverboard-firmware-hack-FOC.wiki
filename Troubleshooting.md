@@ -16,6 +16,10 @@ The board is turning off
 * Check the [Battery section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery#troubleshooting)
 <br>
 
+You hear beeps
+* Check [Diagnostics section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
+<br>
+
 Please also check in the Wiki the troubleshooting section of the variant you are using.
 
 
