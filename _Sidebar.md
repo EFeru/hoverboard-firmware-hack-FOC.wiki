@@ -16,4 +16,5 @@
 * [Setup current and speed limits](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Setup-current-and-speed-limits)
 * [Battery](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Battery)
 * [Diagnostics](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
+* [Troubleshooting](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Troubleshooting)
 * [Debug Serial](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Debug-Serial)
