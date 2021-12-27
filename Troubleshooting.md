@@ -18,8 +18,11 @@ The board is turning off
 
 You hear beeps
 * Check [Diagnostics section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
+* Please also check in the Wiki the troubleshooting section of the variant you are using
 <br>
 
-Please also check in the Wiki the troubleshooting section of the variant you are using.
+Wheels are not spinning in a smooth/normal way
+* You board might have phases/hall wires mapped in a different way, check [firmware compatibility section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility#troubleshooting)
+<br>
 
 
