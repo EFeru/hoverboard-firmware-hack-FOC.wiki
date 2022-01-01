@@ -17,7 +17,7 @@ The board turns on/off/on/off.....
 <br>
 
 The board is turning off
-* Check the [Battery section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery#troubleshooting)
+* Check the [Battery troubleshooting section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery#troubleshooting)
 <br>
 
 You hear beeps
