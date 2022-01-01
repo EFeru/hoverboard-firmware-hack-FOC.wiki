@@ -11,7 +11,7 @@ Connect a [FTDI Serial adapter](https://s.click.aliexpress.com/e/_AqPOBr) or a [
 For a more detailed troubleshooting you can use 
 
 ## Wiring:
-* Connect GND and RX of a 3.3v uart-usb/FTDI adapter to the left (USART2) or right sensor board cable (USART3) depending on config.h settings
+* Connect GND and RX of a 3.3v uart-usb/FTDI adapter to the left (DEBUG_SERIAL_USART2) or right sensor board cable (DEBUG_SERIAL_USART3) depending on config.h settings
 
 ⚠ Red wire from sensor cable delivers 15v !!!
 
