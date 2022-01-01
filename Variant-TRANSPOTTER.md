@@ -1,5 +1,5 @@
 ## Build
-[Transpotter build from Niklas Fauth](https://github.com/NiklasFauth/hoverboard-firmware-hack/wiki/Build-Instruction:-TranspOtter)
+[Transpotter build from Lucy](https://github.com/NiklasFauth/hoverboard-firmware-hack/wiki/Build-Instruction:-TranspOtter)
 
 
 ## How To Use
