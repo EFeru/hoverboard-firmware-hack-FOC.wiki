@@ -5,7 +5,8 @@ The board is not turning on, you hear the power stage buzz noise but no melody
 <br>
 
 The board is not turning on, you can't hear the power stage buzz noise, and no melody
-* Could be the TIP127 are defective, you can test it with a multimeter
+* Could be the TIP127 are defective, you can test it with a multi-meter
+* Check that power is connected and voltage is >36V while flashing. If the board draws more than 100mA in idle, it's probably broken
 <br>
 
 You are unable to unlock the chip or flash the firmware
