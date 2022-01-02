@@ -1,10 +1,10 @@
 Welcome to the Hoverboard FOC Firmware wiki!
 
 # Getting started
-* [Is your board compatible with this firmware ?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility)
-* [How to unlock the MCU](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/How-to-Unlock-MCU-Flash)
-* [Selecting the right Variant](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Variants)
-* [Compiling and flashing the firmware](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Compiling-and-flashing-the-firmware)
+* [Is your board compatible with this firmware?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility)
+* [How to unlock the MCU?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/How-to-Unlock-MCU-Flash)
+* [How to select the variant and configure it?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Variants)
+* [How to compile and flash the firmware?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Compiling-and-flashing-the-firmware)
 
 # Troubleshooting
 * [What are the meaning of the beeps?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
