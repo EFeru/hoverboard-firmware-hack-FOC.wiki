@@ -1,6 +1,6 @@
 This wiki page explains how to unlock the flash of an STM32 or a GD32 to allow re-flashing with a custom firmware.
 
-### WARNING: This procedure can erase the MCU firmware irreversibly! Perform these steps at your own risk!
+### WARNING: This procedure will erase the stock MCU firmware irreversibly! Perform these steps at your own risk!
 
 # Method 1: Using ST-Link Utility
 
