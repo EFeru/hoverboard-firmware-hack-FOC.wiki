@@ -12,6 +12,7 @@
   * [TRANSPOTTER](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Variant-TRANSPOTTER)
   * [SKATEBOARD](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Variant-SKATEBOARD)
   * [HOVERBOARD](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Variant-HOVERBOARD)
+* [Dual Inputs](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Dual-Inputs)
 * [Compiling and flashing the firmware](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Compiling-and-flashing-the-firmware)
 * [Input Calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration)
 * [Setup current and speed limits](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Setup-current-and-speed-limits)
