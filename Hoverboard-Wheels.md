@@ -1,4 +1,3 @@
-# Hoverboard Wheels
 Hoverboard wheels come in different sizes(4.5",6.5",8",8.5",10"), different printing, with tube or tubeless.<br>
 
 All have been successfully used with this firmware as the wheel share those same characteristics:
