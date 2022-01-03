@@ -15,7 +15,7 @@ Unfortunately the quality of the wheel might differ, over the years the inner de
 - different number of coil parallel wires(3,4,5) and thickness 
 
 In fact, you can end up with wheels being rated 250W,300W or 350W.<br>
-Depending on your project you might want to check the type of wheels you have, as it can result in less power and more heating.
+Depending on your project you might want to open your wheels and check how it's built, as it can result in less power and more heating.<br>
 
 # Using the firmware with other wheels
 The firmware might work with different type of Motor/Wheels.<br>
