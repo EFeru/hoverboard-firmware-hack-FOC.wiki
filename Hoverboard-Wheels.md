@@ -37,4 +37,5 @@ Here are a few interesting builds with hoverboard wheels, you will find many mor
 * [Nice teardown with explanation of the characteristics](https://discourse.odriverobotics.com/t/project-hoverarm/441/2?u=madcowswe)
 * [Torque/Price ratio](https://youtu.be/_VUtfK4bCl8?t=33)
 * [Great explanation of the hall sensor resolution of a hoverboard wheel](https://www.youtube.com/watch?v=_VUtfK4bCl8&t=533s)
+* [3D models of all of 6.5" wheel's parts](https://grabcad.com/library/6-5-hoverboard-hubmotor-wheel-1)
 
