@@ -36,8 +36,8 @@ Update n_polepairs parameter in [BLDC_controller_data](https://github.com/EFeru/
 
 # Wiring from Star to Delta
 Hoverboard wheels can be rewired from Star to Delta to trade Torque for Speed.<br>
-This will increase the KV rate by a factor of 1.73 times(√3), butalso increase the current by the same factor.<br>
-It was successfully tested with this firmware, resulting in a speed increase from 640rpms to 1120rpms with no load, so an increase of the Kv rating from 16 to 28, and a 0.39 Ohm phase to phase resistance, on wheels with 30mm magnets and 5 parallel wires.<br>
+This will increase the KV rate by a factor of 1.73 times(√3), but also increase the current by the same factor.<br>
+It was successfully tested with this firmware in FOC mode, resulting in a speed increase from 640rpms to 1120rpms with no load, so an increase of the Kv rating from 16 to 28, and a 0.39 Ohm phase to phase resistance, on wheels with 30mm magnets and 5 parallel wires.<br>
 
 # Links
 Here are a few interesting builds with hoverboard wheels, you will find many more on Youtube !!!
