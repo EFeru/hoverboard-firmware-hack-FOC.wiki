@@ -1,18 +1,18 @@
 Hoverboard wheels come in many different sizes, printings, tires and power ratings.<br>
 
-| Picture<br> | Size <br> | Tire<br>Type  | Tire<br>Size | Power<br>Rating  |
-| ------- | ----- | ----- | ---- | ------ |
-| <img src="https://drive.google.com/thumbnail?id=1jtvE9XcDBZis_5XwyugJQvqIJD7z01X2" width="120"> | 4.5"  | Solid | ??????    | 180W | 
-| <img src="https://drive.google.com/thumbnail?id=10qBZ4eAFGAv8huxfomH0rLl9VlByFQKH" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |
-| <img src="https://drive.google.com/thumbnail?id=1AqRxtBvABjeQYgtRGg2a1OrjbfCo8IA7" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |
-| <img src="https://drive.google.com/thumbnail?id=1xZatEkNU_Rh7sZDLjXGNLhKUtFCsg6pN" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |
-| <img src="https://drive.google.com/thumbnail?id=1eLg0Lg0-6SqROZV6wR4g9FZOCtOlyHj5" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |
-| <img src="https://drive.google.com/thumbnail?id=1LCvLlRESiAXry1dUgXucT6fOZXsHr_5f" width="120"> | 8"    | Solid | 200x50    | 200-300W |
-| <img src="https://drive.google.com/thumbnail?id=1NHY8mpIcQ_T5Z5nTjn0pawj6Ief38EF6" width="120"> | 8.5"  | Solid |           | 300W |
-| <img src="https://drive.google.com/thumbnail?id=1_G8IgQ6aO0icGKSYZ4HZTQImsYzS3zBR" width="120"> | 8.5"  | Solid |           | 300W |
-| <img src="https://drive.google.com/thumbnail?id=1S5bVLg5aa4_izcL6jKxIG6N4_UobY0Jx" width="120"> | 10"   | Tube  | 10x2.125  | 250W | 
-| <img src="https://drive.google.com/thumbnail?id=1Lw8DC6GD5LpjBAyvdXG9lGyMC1HzKuKu" width="120"> | 10"   | Tube  | 10x2.125  | 250W |
-| <img src="https://drive.google.com/thumbnail?id=1DLcLhXhUQAKuehNkI0sbEbFg5GaCgKXF" width="120"> | 10"   | Tubeless | 70/65-6.5 | 300W |
+| Picture<br> | Size <br> | Tire<br>Type  | Tire<br>Size | Power<br>Rating  | Magnet<br>Size | Parallel<br>Wires | 
+| ------- | ----- | ----- | ---- | ------ | ----- | ----- |
+| <img src="https://drive.google.com/thumbnail?id=1jtvE9XcDBZis_5XwyugJQvqIJD7z01X2" width="120"> | 4.5"  | Solid | ??????    | 180W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=10qBZ4eAFGAv8huxfomH0rLl9VlByFQKH" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1AqRxtBvABjeQYgtRGg2a1OrjbfCo8IA7" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1xZatEkNU_Rh7sZDLjXGNLhKUtFCsg6pN" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1eLg0Lg0-6SqROZV6wR4g9FZOCtOlyHj5" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1LCvLlRESiAXry1dUgXucT6fOZXsHr_5f" width="120"> | 8"    | Solid | 200x50    | 200-300W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1NHY8mpIcQ_T5Z5nTjn0pawj6Ief38EF6" width="120"> | 8.5"  | Solid |           | 300W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1_G8IgQ6aO0icGKSYZ4HZTQImsYzS3zBR" width="120"> | 8.5"  | Solid |           | 300W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1S5bVLg5aa4_izcL6jKxIG6N4_UobY0Jx" width="120"> | 10"   | Tube  | 10x2.125  | 250W |       |     |
+| <img src="https://drive.google.com/thumbnail?id=1Lw8DC6GD5LpjBAyvdXG9lGyMC1HzKuKu" width="120"> | 10"   | Tube  | 10x2.125  | 250W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1DLcLhXhUQAKuehNkI0sbEbFg5GaCgKXF" width="120"> | 10"   | Tubeless | 70/65-6.5 | 300W |      |     |
 
 All have been successfully used with this firmware as the wheel share those same characteristics:
 - 15 pole pairs
