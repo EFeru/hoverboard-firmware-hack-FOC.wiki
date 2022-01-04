@@ -55,7 +55,7 @@ This is the pin mapping this firmware is using, you might have to adapt it to yo
 |BUTTON|PA1|PB9|
 |CHARGER|PA12|PA11|
 
-# Other boards and available firmware
+# Other boards
 ## Artery boards
 For boards with AT32F403RCT6 or AT32F413RCT7 chips, please check following [Firmware](https://github.com/cloidnerux/hoverboard-firmware-hack).<br>
 
