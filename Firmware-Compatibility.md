@@ -57,7 +57,7 @@ This is the pin mapping this firmware is using, you might have to adapt it to yo
 
 # Other boards
 ## Artery boards
-Those boards are the cheapest and more common ones available on Aliexpress now, it has a AT32F403RCT6 or AT32F413RCT7 chip, but is not compatible with FOC firmware. Please check following [Firmware](https://github.com/cloidnerux/hoverboard-firmware-hack).<br>
+Those boards are the cheapest and more common ones available on Aliexpress now, it has a AT32F403RCT6 or AT32F413RCT7 chip, but is not compatible with FOC firmware. Please check following firmware for [AT32F403RCT6](https://github.com/cloidnerux/hoverboard-firmware-hack) and [AT32F413RCT7](https://github.com/thanek/hoverboard-firmware-hack).<br>
  
 <img src="https://raw.githubusercontent.com/cloidnerux/hoverboard-firmware-hack/master/pinout.png" width="700">
 
