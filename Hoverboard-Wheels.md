@@ -3,7 +3,7 @@ Hoverboard wheels come in many different sizes, printings, tires and power ratin
 Disclaimer: the table below is work in progress and will be updated later.
 | Picture<br> | Size <br> | Tire<br>Type  | Tire<br>Size | Power<br>Rating  | Magnet<br>Size | Parallel<br>Wires | 
 | ------- | ----- | ----- | ---- | ------ | ----- | ----- |
-| <img src="https://drive.google.com/thumbnail?id=1jtvE9XcDBZis_5XwyugJQvqIJD7z01X2" width="120"> | 4.5"  | Solid | ??????    | 180W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1jtvE9XcDBZis_5XwyugJQvqIJD7z01X2" width="120"> | 4.5"  | Solid | ??????    | 180W |  20    |   2  |
 | <img src="https://drive.google.com/thumbnail?id=10qBZ4eAFGAv8huxfomH0rLl9VlByFQKH" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
 | <img src="https://drive.google.com/thumbnail?id=1AqRxtBvABjeQYgtRGg2a1OrjbfCo8IA7" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
 | <img src="https://drive.google.com/thumbnail?id=1xZatEkNU_Rh7sZDLjXGNLhKUtFCsg6pN" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
