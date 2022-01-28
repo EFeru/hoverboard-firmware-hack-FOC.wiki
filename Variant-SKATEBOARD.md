@@ -14,7 +14,7 @@ DEBUG_SERIAL will be automatically enabled on the opposite cable.<br>
 Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
 
 ## Calibration:
-Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Calibration) for better control.<br>
+Proceed with [calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) for better control.<br>
 This variant is expecting only one mid-resting input, calibration will be rejected otherwise.
 
 ## Troubleshooting:
