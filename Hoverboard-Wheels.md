@@ -43,6 +43,8 @@ Hoverboard wheels can be rewired from Star to Delta to trade Torque for Speed.<b
 This will increase the KV rate by a factor of 1.73 times(√3), but also increase the current by the same factor.<br>
 It was successfully tested with this firmware in FOC mode, resulting in a speed increase from 640rpms to 1120rpms with no load, so an increase of the Kv rating from 16 to 28, and a 0.39 Ohm phase to phase resistance, on wheels with 30mm magnets and 5 parallel wires.<br>
 
+To be checked : Delta wiring is introducing a 30° angle shift, which will result in a much faster speed in one direction when used with Commutation or Sinusoidal control.
+
 # Links
 Here are a few interesting builds with hoverboard wheels, you will find many more on Youtube !!!
 * [Mounting bigger tires on a 6.5" wheel](https://www.youtube.com/watch?v=oUuCi9lp9IE), [and tips](https://www.youtube.com/watch?v=JfunCyaqGaQ)
