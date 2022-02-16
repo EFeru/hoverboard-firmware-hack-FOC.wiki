@@ -8,6 +8,6 @@ Welcome to the Hoverboard FOC Firmware wiki!
 * [How to compile and flash the firmware?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Compiling-and-flashing-the-firmware)
 
 # Troubleshooting
-* [What are the meaning of the beeps?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
+* [What do the beeps mean?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
 * [Possible issues and solutions](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Troubleshooting)
 * [How to debug?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Debug-Serial)
