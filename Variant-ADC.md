@@ -1,4 +1,5 @@
 This variant can be used with analog inputs like potentiometers, joysticks or throttle/brake handles, even if using hall sensors.
+[Here](https://www.youtube.com/watch?v=q451WdEPkjo) is a video walking you through how to setup the firmare to use it with a joystick.
 
 ## Configuration/Parameters
 * ADC_ALTERNATE_CONNECT : to swap the inputs, in case you cannot do it physically
