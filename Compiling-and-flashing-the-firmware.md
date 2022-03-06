@@ -17,7 +17,7 @@ To build and flash choose one of the following methods:
 - Click on latest build
 - Download the build zip file from the Artifacts section:
 
-![unlock1](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/master/docs/pictures/wiki_unlock/download_build.png)
+![Download build](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/master/docs/pictures/wiki_unlock/download_build.png)
 
 ### Method 1: Using Platformio IDE
 
