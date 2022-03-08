@@ -12,6 +12,7 @@ To build and flash choose one of the following methods:
 
 ### Method 0: Using GitHub Fork
 - Fork the project
+- Remove the semicolon in front of the desired Variant in platformio.ini
 - Modify desired source files and commit
 - Go to Actions (in the repo top menu)
 - Click on latest build
