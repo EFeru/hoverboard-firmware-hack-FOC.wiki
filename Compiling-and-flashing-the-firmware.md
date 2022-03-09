@@ -12,12 +12,15 @@ To build and flash choose one of the following methods:
 
 ### Method 0: Using GitHub Fork
 - Fork the project
+- Activate the workflows in the Actions tab
 - Remove the semicolon in front of the desired Variant in platformio.ini
 - Modify desired source files and commit
 - Go to Actions (in the repo top menu)
 - Click on latest build
 - Download the build zip file from the Artifacts section (see picture below)
 - Upload desired `firmware.bin` file using [ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html)
+
+Step by step [video](https://youtu.be/IwzGuKoN-cY). 
 
 ![Download build](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/master/docs/pictures/wiki_unlock/download_build.png)
 
