@@ -9,7 +9,7 @@ Disclaimer: the table below is work in progress and will be updated later.
 | <img src="https://drive.google.com/thumbnail?id=1xZatEkNU_Rh7sZDLjXGNLhKUtFCsg6pN" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
 | <img src="https://drive.google.com/thumbnail?id=1eLg0Lg0-6SqROZV6wR4g9FZOCtOlyHj5" width="120"> | 6.5"  | Solid | 165x45    | 200-300W |      |     |
 | <img src="https://drive.google.com/thumbnail?id=1LCvLlRESiAXry1dUgXucT6fOZXsHr_5f" width="120"> | 8"    | Solid | 200x50    | 200-300W |      |     |
-| <img src="https://drive.google.com/thumbnail?id=1NHY8mpIcQ_T5Z5nTjn0pawj6Ief38EF6" width="120"> | 8.5"  | Solid |           | 300W |      |     |
+| <img src="https://drive.google.com/thumbnail?id=1NHY8mpIcQ_T5Z5nTjn0pawj6Ief38EF6" width="120"> | 8.5"  | Solid | 200x90    | 300W |      |     |
 | <img src="https://drive.google.com/thumbnail?id=1_G8IgQ6aO0icGKSYZ4HZTQImsYzS3zBR" width="120"> | 8.5"  | Solid |           | 300W |      |     |
 | <img src="https://drive.google.com/thumbnail?id=1S5bVLg5aa4_izcL6jKxIG6N4_UobY0Jx" width="120"> | 10"   | Tube  | 10x2.125  | 250W |       |     |
 | <img src="https://drive.google.com/thumbnail?id=1Lw8DC6GD5LpjBAyvdXG9lGyMC1HzKuKu" width="120"> | 10"   | Tube  | 10x2.125  | 250W |      |     |
