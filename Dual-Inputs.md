@@ -1,4 +1,3 @@
-# Dual Inputs
 The firmware supports the input to be provided from two different sources connected to the Left and Right cable, respectively. To enable dual-inputs functionality uncomment `#define DUAL_INPUTS` in config.h for the respective variant. Various dual-inputs combinations can be realized as illustrated in the following table:
 | Left | Right | Availability |
 | --- | --- | --- |
