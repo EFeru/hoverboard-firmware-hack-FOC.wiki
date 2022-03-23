@@ -10,7 +10,7 @@ DEBUG_SERIAL will be automatically enabled on the opposite cable.<br>
 ## Wiring:
 * Connect the receiver signal to green wire on right sensor cable(shorter)
 
-⚠ Red wire from sensor cable delivers 15v !!!
+⚠️ Red wire from sensor cable delivers 15v !!!
 Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
 
 ## Calibration:
