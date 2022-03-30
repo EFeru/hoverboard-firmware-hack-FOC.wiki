@@ -50,7 +50,6 @@ This is the pin mapping this firmware is using, you might have to adapt it to yo
 |RIGHT_DC_CUR|PC1||
 |RIGHT_U_CUR|PC4||
 |RIGHT_V_CUR|PC5||
-|DCLINK|PC2|PA1|
 |OFF|PA5|PC15|
 |BUTTON|PA1|PB9|
 |CHARGER|PA12|PA11|
