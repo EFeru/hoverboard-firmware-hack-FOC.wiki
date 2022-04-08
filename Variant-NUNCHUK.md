@@ -1,7 +1,9 @@
 This variant can be used with Wii Nunchuk (not the Wiimote).
 
 ## Wiring:
+* Connect nunchuk's VCC to 3.3v from programming port or from a voltage regulator, ⚠️ Red wire from sensor cable delivers 15v !!!
 * Connect blue wire to SCL and green wire to SDA on right sensor board cable(shorter)
+* Connect nunchuk to ground, ⚠️ On some boards, the black wire is 15v !!! Check with a multi-meter to make sure 15V and ground are not swapped
 * ⚠ 100k Pull up resistors connected to 3.3v are recommended to prevent the board to go full speed if nunchuk is disconnected
 
 |SCL|--|3.3v|
@@ -9,9 +11,6 @@ This variant can be used with Wii Nunchuk (not the Wiimote).
 |GND|--|SDA|
 
 Recommendation: Nunchuk Breakout Board https://github.com/Jan--Henrik/hoverboard-breakout
-
-⚠️ Red wire from sensor cable delivers 15v !!!
-Use 3.3v from programming port or a voltage regulator.
 
 ## Calibration:
 Proceed with [calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) for better control.
