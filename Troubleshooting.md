@@ -5,8 +5,12 @@ The board is not turning on, you hear the power stage buzz noise but no melody
 <br>
 
 The board is not turning on, you can't hear the power stage buzz noise, and no melody
-* Could be the TIP127 are defective, you can test it with a multi-meter
+* Could be the TIP127 mosfet are defective, you can test it with a multi-meter
 * Check that power is connected and voltage is >36V while flashing. If the board draws more than 100mA in idle, it's probably broken
+<br>
+
+The board is turning on as soon as the battery is connected
+* The TIP127 mosfet is defective, check if it's shorted with a multi-meter
 <br>
 
 You are unable to unlock the chip or flash the firmware
@@ -24,6 +28,10 @@ The board is turning off
 You hear beeps
 * Check [Diagnostics section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
 * Please also check in the Wiki the troubleshooting section of the variant you are using
+<br>
+
+The board turns on, there are no error beeps,  wheels are not spinning
+* Make sure you did proper [Auto-Calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) 
 <br>
 
 Wheels are not spinning in a smooth/normal way
