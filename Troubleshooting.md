@@ -31,7 +31,7 @@ You hear beeps
 <br>
 
 The board turns on, there are no error beeps,  wheels are not spinning
-* Make sure you did proper [Auto-Calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) 
+* Make sure you did proper [Auto-Calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration#auto-calibration) 
 <br>
 
 Wheels are not spinning in a smooth/normal way
