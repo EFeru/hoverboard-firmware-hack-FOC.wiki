@@ -7,11 +7,10 @@ You can use CONTROL_PWM_LEFT instead if you need to use the left sensor cable.<b
 DEBUG_SERIAL will be automatically enabled on the opposite cable.<br>
 
 ## Wiring:
+* Connect your receiver VCC to 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator, ⚠️ Red wire from sensor cable delivers 15v !!!
 * Connect channel 1(steering) of your receiver to blue wire and channel 2(speed) to green wire of the cable selected in config.h
+* Connect the receiver to ground, ⚠️ On some boards, the black wire is 15v !!! Check with a multi-meter to make sure 15V and ground are not swapped
 * PWM is highly prone to noise : keep cables short, use 100nf capacitors, use shielded cable, use ferrites, stabilize voltage
-
-⚠ Red wire from sensor cable delivers 15v !!!
-Use 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator.
 
 ## Transmitter configuration:
 * Assign desired joystick to channel 1(steering) and channel 2(throttle)
