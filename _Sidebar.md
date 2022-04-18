@@ -15,6 +15,7 @@
 * [Dual Inputs](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Dual-Inputs)
 * [Compiling and flashing the firmware](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Compiling-and-flashing-the-firmware)
 * [Input Calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration)
+* [Parameters](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Parameters)
 * [Setup current and speed limits](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Setup-current-and-speed-limits)
 * [Battery](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Battery)
 * [Diagnostics](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
