@@ -21,3 +21,4 @@
 * [Diagnostics](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
 * [Troubleshooting](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Troubleshooting)
 * [Debug Serial](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Debug-Serial)
+* [Sideboards](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Sideboards)
