@@ -15,7 +15,7 @@ The [STM](https://github.com/EFeru/hoverboard-sideboard-hack-STM) firmware can b
 
 
 Those boards can have different IMUs, not all are fully supported:
-|IMU|Has DMP|Is supported|Comment|
+|IMU|DMP<br>Available|DMP<br>Supported|Comment|
 |---|---|---|---|
 |MPU6050|✔️|✔️||
 |MPU6050C|✔️|✔️||
