@@ -1,4 +1,4 @@
-Parameters are used in config.h to configure the behavior of the firmware, by enabling/disabling features, or adjust value.
+Parameters are used in config.h to configure the behavior of the firmware, by enabling/disabling features, or adjusting value.
 
 ### Battery Management
 For parameters related to Battery Management, please visit following [wiki section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery).
