@@ -1,4 +1,4 @@
-⚠️ Not implemented yet ⚠️
+⚠️ Not implemented yet, don't flash this ⚠️
 
 The balancing part of the FOC firmware has not been implemented.<br>
 See the [Sideboards](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Sideboards) section for more details.
