@@ -14,7 +14,7 @@ This variant can be used with analog inputs like potentiometers, joysticks or th
 * If you don’t need steering, set input1_type to 0 in order to disable the input or go through the auto-calibration procedure
 
 ## :control_knobs: Calibration:
-Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) for better control and proper ADC protection.
+Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) to select the right type of inputs, for better control and proper ADC protection.
 
 ## :toolbox: Troubleshooting:
 If wheels are not spinning or the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics), make sure you have done proper calibration.
