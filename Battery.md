@@ -5,7 +5,7 @@ Batteries up to 12S have been used safely in the community, but do it at your ow
 ## :electric_plug: Charging
 You can charge the battery through the mainboard pcb or connect the battery directly to the charger through a custom xt60 adapter. 
 
-## :warning: Battery level low alerts:
+## :bell: Battery level low alerts:
 Default battery level are for safe use of LIPO batteries.<br>
 You can adjust the levels to your needs in [config.h](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/master/Inc/config.h) if you want    to use a battery with a different chemistry.
 
