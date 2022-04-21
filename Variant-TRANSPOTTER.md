@@ -1,5 +1,5 @@
 ## :hammer_and_wrench:Build
-[Transpotter build from Lucy](https://github.com/NiklasFauth/hoverboard-firmware-hack/wiki/Build-Instruction:-TranspOtter)
+Transpotter build from [Lucy](https://github.com/NiklasFauth/hoverboard-firmware-hack/wiki/Build-Instruction:-TranspOtter) and [Jana](https://hackaday.io/project/161891-transpotter-ng)
 
 ## :electric_plug: Wiring:
 * Connect the potentiometer VCC to 3.3v from programming port or from a voltage regulator, ⚠️ Red wire from sensor cable delivers 15v !!!
