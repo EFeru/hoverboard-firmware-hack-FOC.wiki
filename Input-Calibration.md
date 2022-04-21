@@ -18,7 +18,7 @@ This type of input will be mapped to a positive ouput(voltage/speed/torque) only
 
 0----------> INPUT_MAX(1000)
 
-The [hovercar](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Variant-HOVERCAR) variant for example is using such inputs (throttle/brake handles or pedals)
+The [hovercar](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Variant-HOVERCAR) variant for example is using such inputs (throttle/brake handles or pedals).
 
 ### :joystick: Mid-resting pot(2)
 This type of input will be mapped to a positive and negative ouput(voltage/speed/torque) on each side of the resting/middle position.<br>
