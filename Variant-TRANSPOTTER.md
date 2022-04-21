@@ -1,7 +1,7 @@
-## Build
+## :hammer_and_wrench:Build
 [Transpotter build from Lucy](https://github.com/NiklasFauth/hoverboard-firmware-hack/wiki/Build-Instruction:-TranspOtter)
 
-## Wiring:
+## :electric_plug: Wiring:
 * Connect the potentiometer VCC to 3.3v from programming port or from a voltage regulator, ⚠️ Red wire from sensor cable delivers 15v !!!
 * Connect the output of the potentiometer to the blue wire (ADC1) for distance and green wire (ADC2) for steering on left sensor board cable
 * Connect the potentiometer/hall sensor to ground, ⚠️ On some boards, the black wire is 15v !!! Check with a multi-meter to make sure 15V and ground are not swapped
