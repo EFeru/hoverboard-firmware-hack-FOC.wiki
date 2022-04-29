@@ -22,7 +22,7 @@ The board turns on/off/on/off.....
 <br>
 
 The board is turning off
-* Check the [Battery troubleshooting section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery#troubleshooting)
+* Check the [Battery troubleshooting section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery#toolbox-troubleshooting)
 <br>
 
 You hear beeps
@@ -35,7 +35,7 @@ The board turns on, there are no error beeps,  wheels are not spinning
 <br>
 
 Wheels are not spinning in a smooth/normal way
-* You board might have phases/hall wires mapped in a different way, check [firmware compatibility section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility#troubleshooting)
+* You board might have phases/hall wires mapped in a different way, check [firmware compatibility section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility#toolbox-troubleshooting)
 <br>
 
 
