@@ -17,4 +17,4 @@ This variant can be used with analog inputs like potentiometers, joysticks or th
 Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) to select the right type of inputs, for better control and proper ADC protection.
 
 ## :toolbox: Troubleshooting:
-If wheels are not spinning or the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics), make sure you have done proper calibration.
+If wheels are not spinning or you get 2 [beeps](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics), make sure you have done proper [calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration).
