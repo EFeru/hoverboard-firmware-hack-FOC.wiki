@@ -20,6 +20,7 @@ You can adjust the levels to your needs in [config.h](https://github.com/Emanuel
 
 ## :zzz: Inactivity timeout - Power Saving
 The board will automatically power off after approximatively 8 minutes of inactivity by default.<br>
+The counter is reset if commands or cruise target are below -30 or above 30.<br> 
 Parameter INACTIVITY_TIMEOUT can be used to set up the number of minutes of inactivity before power off. It is not very precise.<br>
 
 ## :chart_with_downwards_trend: Calibration:
