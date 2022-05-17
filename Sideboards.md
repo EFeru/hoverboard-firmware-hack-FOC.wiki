@@ -21,7 +21,7 @@ Those boards can have different IMUs, not all are fully supported:
 |MPU6050C||✔️|✔️|✔️|✔️|same as MPU6050C?|
 |MPU6052C|[Link](https://drive.google.com/file/d/1DTTw_TAknE0gYZlfTOdOnHFEFR6pCwcD/view?usp=sharing)|✔️|✔️|✔️|✔️||
 |MPU6050A|[Link](https://drive.google.com/file/d/18sDOIVKMPTfs7OsJj31l4oNfDKk8KAgi/view?usp=sharing)|✔️|✔️|✔️|❌|It's actually an ICM-20689|
-|ICM-20618|[Link](https://drive.google.com/file/d/1RLuxX0PmOjwHCFR1ZKVVQZFzVGuWybMw/view?usp=sharing)|||||
+|ICM-20618|[Link](https://drive.google.com/file/d/1RLuxX0PmOjwHCFR1ZKVVQZFzVGuWybMw/view?usp=sharing)|❓|❓|✔️|❓|
 |ICM-20630||||||
 |ICM-20681||||||
 |BNO055||||||
