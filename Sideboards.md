@@ -18,7 +18,7 @@ Those boards can have different IMUs, not all are fully supported:
 |IMU|Datasheet|Raw<br>Accel.<br>Data|Raw<br>Gyro<br>Data|DMP<br>Available|DMP<br>Supported|Comment|
 |---|---|---|---|---|---|---|
 |MPU6050|[Link](https://drive.google.com/file/d/18vX9rTdYyMq_d8UrNVVwJXw5FshfTLZK/view?usp=sharing)|✔️|✔️|✔️|✔️||
-|MPU6050C||✔️|✔️|✔️|✔️|same as MPU6050C|
+|MPU6050C||✔️|✔️|✔️|✔️|same as MPU6050C?|
 |MPU6052C|[Link](https://drive.google.com/file/d/1DTTw_TAknE0gYZlfTOdOnHFEFR6pCwcD/view?usp=sharing)|✔️|✔️|✔️|✔️||
 |MPU6050A|[Link](https://drive.google.com/file/d/18sDOIVKMPTfs7OsJj31l4oNfDKk8KAgi/view?usp=sharing)|✔️|✔️|✔️|❌|It's actually an ICM-20689|
 |ICM-20618|[Link](https://drive.google.com/file/d/1RLuxX0PmOjwHCFR1ZKVVQZFzVGuWybMw/view?usp=sharing)|||||
