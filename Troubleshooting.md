@@ -6,7 +6,7 @@ The board is not turning on, you hear the power stage buzz noise but no melody
 <br>
 
 The board is not turning on, you can't hear the power stage buzz noise, and no melody
-* the first TIP127 mosfet might be defective
+* the top TIP127 mosfet might be defective (Q2 in [schematics](/docs/20150722_hoverboard_sch.pdf))
 <br>
 
 The board is turning on as soon as the battery or charger is connected
