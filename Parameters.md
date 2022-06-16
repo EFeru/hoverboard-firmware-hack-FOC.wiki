@@ -3,13 +3,13 @@ Parameters are used in [config.h](https://github.com/EFeru/hoverboard-firmware-h
 ### :battery: Battery Management
 For parameters related to Battery Management, please visit following [wiki section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery).
 
-### Motor Control
+### :control_knobs: Motor Control
 Motor Control Type, Control Mode and Field Weakening/Phase Advance are described in the [readme](https://github.com/EFeru/hoverboard-firmware-hack-FOC#foc-firmware).
 
 ### Variant specific parameters
 Variant specific parameters are covered in the wiki section of for each variant.
 
-### :control_knobs: Input Calibration
+### :joystick: Input Calibration
 For Parameters related to Input Calibration, please visit following [wiki section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration).
 
 ## Further Input processing
