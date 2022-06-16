@@ -4,7 +4,7 @@ Parameters are used in [config.h](https://github.com/EFeru/hoverboard-firmware-h
 For parameters related to Battery Management, please visit following [wiki section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Battery).
 
 ### Motor Control
-Motor Control Type, Control Mode and Field Weakening/Phase Advance are described in the [readme](https://github.com/EFeru/hoverboard-firmware-hack-FOC/edit/main/README.md#foc-firmware).
+Motor Control Type, Control Mode and Field Weakening/Phase Advance are described in the [readme](https://github.com/EFeru/hoverboard-firmware-hack-FOC#foc-firmware).
 
 ### Variant specific parameters
 Variant specific parameters are covered in the wiki section of for each variant.
