@@ -6,6 +6,9 @@ For parameters related to Battery Management, please visit following [wiki secti
 ### :control_knobs: Motor Control
 Motor Control Type, Control Mode and Field Weakening/Phase Advance are described in the [readme](https://github.com/EFeru/hoverboard-firmware-hack-FOC#foc-firmware).
 
+### Current and Speed limits
+For Current and Speed limits, please visit following [wiki section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Setup-current-and-speed-limits)
+
 ### Variant specific parameters
 Variant specific parameters are covered in the wiki section of for each variant.
 
