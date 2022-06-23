@@ -6,11 +6,11 @@ The board is not turning on, you hear the power stage buzz noise but no melody
 <br>
 
 The board is not turning on, you can't hear the power stage buzz noise, and no melody
-* the top TIP127 mosfet might be defective (Q2 in [schematics](/docs/20150722_hoverboard_sch.pdf))
+* the top TIP127 mosfet might be defective (Q2 in [schematics](https://github.com/EFeru/hoverboard-firmware-hack-FOC/blob/main/docs/20150722_hoverboard_sch.pdf))
 <br>
 
 The board is turning on as soon as the battery or charger is connected
-* The top TIP127 mosfet is probably shorted (Q2 in [schematics](/docs/20150722_hoverboard_sch.pdf)). Use a multi-meter to check the continuity between drain and source. If your multi-meter beeps, the mosfet is shorted so you need to replace it
+* The top TIP127 mosfet is probably shorted (Q2 in [schematics](https://github.com/EFeru/hoverboard-firmware-hack-FOC/blob/main/docs/20150722_hoverboard_sch.pdf)). Use a multi-meter to check the continuity between drain and source. If your multi-meter beeps, the mosfet is shorted so you need to replace it
 <br>
 
 When plugging in the battery, the XT60 connector burns
