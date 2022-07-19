@@ -12,6 +12,9 @@ This variant can be used with Wii Nunchuk (not the Wiimote).
 
 Recommendation: Nunchuk Breakout Board https://github.com/Jan--Henrik/hoverboard-breakout
 
+## :gear: Configuration/Parameters
+Please check the [parameters](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Parameters) that are common to all the variants.
+
 ## :control_knobs: Calibration:
 Proceed with [calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) for better control.
 
