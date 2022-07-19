@@ -7,6 +7,8 @@ You can use CONTROL_PPM_LEFT instead if you need to use the left sensor cable.<b
 DEBUG_SERIAL will be automatically enabled on the opposite cable.<br>
 PPM_NUM_CHANNELS is the number of channels for PPM and is 6 by default. As an example Flysky fs-i6ab receiver is sending 8 channels even when used with a 6 channel transmitter<br>
 
+Please also check the [parameters](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Parameters) that are common to all the variants.
+
 ## :electric_plug: Wiring:
 * Connect your receiver VCC to 3.3v from programming port, 5v from hall sensor cable, or a voltage regulator, ⚠️ Red wire from sensor cable delivers 15v !!!
 * Connect PPM port of your receiver to green wire on right sensor cable(shorter)
