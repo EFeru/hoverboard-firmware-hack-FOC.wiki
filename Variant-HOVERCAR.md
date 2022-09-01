@@ -75,6 +75,10 @@ Flysky i6X: https://www.banggood.com/custlink/KmDy5swKPD
 - RC receiver:<br/>
 Flysky FS-iA6B: https://www.banggood.com/custlink/KD3RFswKcT
 
+## :gear: Configuration/Parameters
+* ADC_ALTERNATE_CONNECT : to swap the inputs, in case you cannot do it physically
+* ADC_PROTECT_THRESH : to adjust the threshold below/above the MIN/MAX ADC values that will trigger ADC protection
+* ADC_PROTECT_TIMEOUT : number of wrong / missing input commands before safety state is taken
 
 ### :control_knobs: Calibration:
 Proceed with [calibration](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) for better control.<br>
