@@ -68,7 +68,7 @@ Those boards are the cheapest and more common ones available on Aliexpress now, 
  
 <img src="https://raw.githubusercontent.com/cloidnerux/hoverboard-firmware-hack/master/pinout.png" width="700">
 
-## Split Boards
+## Splitboards
 For split boards with a STM32F130C8T6, GD32F130C8T6 or GD32F130C6T6 chip, please check following [Firmware](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2) and its forks.<br>
 
 <img src="https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2/blob/master/Hardware_Overview_small.png" width="500"><br>
