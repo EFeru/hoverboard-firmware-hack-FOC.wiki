@@ -44,8 +44,8 @@ You hear beeps
 
 The board turns ON, there are no error beeps,  wheels are not spinning
 * Make sure you did proper [Auto-Calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration#auto-calibration) 
+* Don't use a jumper wire instead of the ON/OFF button, firmware will run only when this input is released
 <br>
-* Don't use a jumper wire instead of the ON/OFF button
 
 Wheels are not spinning in a smooth/normal way
 * You board might have phases/hall wires mapped in a different way, check [firmware compatibility section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility#toolbox-troubleshooting)
