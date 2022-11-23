@@ -26,7 +26,7 @@ When plugging in the battery, the XT60 connector burns
 <br>
 
 You are unable to unlock the chip or flash the firmware
-* Check [this](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Compiling-and-flashing-the-firmware) section
+* Check [this](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Compiling-and-flashing-the-firmware#troubleshooting) section
 <br>
 
 The board turns ON/OFF/ON/OFF.....
