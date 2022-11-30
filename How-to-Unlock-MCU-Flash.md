@@ -18,10 +18,8 @@ This procedure will erase the stock MCU firmware irreversibly! Perform these ste
 
 ![unlock2](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/main/docs/pictures/wiki_unlock/unlock_mcu_2.png) 
 
-* Step 6: Select **Disable** in `Read Out Protection` drop-down menu and click `Apply`
-
-![unlock3](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/main/docs/pictures/wiki_unlock/unlock_mcu_3.png)
-<br>⚠️ On GD32 chips, nRST_STOP, nRST_STDBY and WDG_SW should be checked<br>
+* Step 6: Select **Disable** in `Read Out Protection` drop-down menu, check nRST_STOP, nRST_STDBY and WDG_SW if it's not already checked and click `Apply`
+![image](https://user-images.githubusercontent.com/20670049/204760632-2c34a410-8f81-4047-af29-b0386676ff55.png)
 
 * Step 7: Click `Connect to target`
 
