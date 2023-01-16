@@ -16,6 +16,7 @@ Disclaimer: the table below is work in progress and will be updated later.
 | <img src="https://drive.google.com/thumbnail?id=1DLcLhXhUQAKuehNkI0sbEbFg5GaCgKXF" width="120"> | 10"   | Tubeless | 70/65-6.5 | 300W |      |     |
 
 All have been successfully used with this firmware as the wheel share those same characteristics:
+- Brushless
 - 15 pole pairs
 - Wye/star wiring
 - Hall sensors are 120° apart
