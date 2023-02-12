@@ -6,9 +6,8 @@ This variant can be used with Wii Nunchuk (not the Wiimote).
 * Connect nunchuk to ground, ⚠️ On some boards, the black wire is 15v !!! Check with a multi-meter to make sure 15V and ground are not swapped
 * ⚠ 100k Pull up resistors connected to 3.3v are recommended to prevent the board to go full speed if nunchuk is disconnected
 
-|SCL|--|3.3v|
-|-|-|-|
-|GND|--|SDA|
+![image](https://user-images.githubusercontent.com/20670049/218298498-a24b48ce-d7c1-410c-90b0-da9aa4b3c05c.png)
+
 
 Recommendation: Nunchuk Breakout Board https://github.com/Jan--Henrik/hoverboard-breakout
 
