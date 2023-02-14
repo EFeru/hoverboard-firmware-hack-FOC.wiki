@@ -70,3 +70,4 @@ If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hac
 * Assuming RX or/and TX can be defective on your mainboard, you can switch to other sensor cable in config.h 
 * On some boards the wire colors might differ, try switching blue and green wires
 * Your Arduino TX/RX might not be working, you can verify that by trying with and FTDI and the Web tool to confirm the mainboard/firmware is not the issue
+* The 101 smd resistors on the mainboard for those inputs might be either missing or defect(resistance is too high)
