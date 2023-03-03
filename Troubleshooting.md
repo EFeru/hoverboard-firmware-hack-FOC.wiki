@@ -13,7 +13,7 @@ The board is not turning ON, you hear the power stage buzz noise, no melody, the
 * If the led on the mainboard is ON when you press the button, but the board doesn't stay ON when you release the button, you might want to check if you have [another variant](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility#mainboard) of the board
 <br>
 
-The board is turning ON as soon as the battery or charger is connected, and there is a continuous beep when you try to turn it OFF
+The board is turning ON as soon as the battery or charger is connected, and there is a continuous beep after the melody when you try to turn it OFF
 * The top TIP127 mosfet is probably shorted (Q2 in [schematics](https://github.com/EFeru/hoverboard-firmware-hack-FOC/blob/main/docs/20150722_hoverboard_sch.pdf)). Use a multi-meter to check the continuity between drain and source. If your multi-meter beeps, the mosfet is shorted so you need to replace it
 <br>
 
