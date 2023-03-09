@@ -9,7 +9,8 @@ Below 30v, it could be that the power ON button doesn't work anymore, but the th
 Below 18v the mosfets might not get the needed 15v for driving the motors.
 
 ## :electric_plug: Charging
-You can charge the battery through the mainboard pcb or connect the battery directly to the charger through a custom xt60 adapter. 
+You can charge the battery through the mainboard pcb or connect the battery directly to the charger through a custom xt60 adapter.
+If the led on the charger stays green when plugging it in, the battery is probably defective.
 
 ## :bell: Battery level low alerts:
 Default battery level are for safe use of LIPO batteries.<br>
