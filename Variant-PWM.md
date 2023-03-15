@@ -23,7 +23,8 @@ As the speed/load increases, there can be a lot of noise in the PWM signal, trig
 * Assign desired joystick to channel 1(steering) and channel 2(throttle)
 
 ## :control_knobs: Calibration:
-Proceed with [calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) for better control. 
+Proceed with [calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration) for better control..<br>
+This variant is using the [deadband](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration#deadband) parameter to prevent jitter around 0 input due to noise. 
 
 ## :toolbox: Troubleshooting:
 If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/wiki/Diagnostics)
