@@ -42,7 +42,7 @@ You hear beeps
 * Please also check in the Wiki the troubleshooting section of the variant you are using
 <br>
 
-The board turns ON, there are no error beeps,  wheels are not spinning
+The board turns ON, there is no double beep after the Power On melody, there are no error beeps, wheels are not spinning
 * Make sure you did proper [Auto-Calibration](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Input-Calibration#auto-calibration) 
 * Don't use a jumper wire instead of the ON/OFF button, firmware will run only when this input is released
 <br>
