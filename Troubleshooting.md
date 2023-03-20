@@ -47,7 +47,7 @@ The board turns ON, there is no double beep after the Power On melody, there are
 * Don't use a jumper wire instead of the ON/OFF button, firmware will run only when this input is released
 <br>
 
-Wheels are not spinning in a smooth/normal way
+Wheels are not spinning in a smooth/normal way, or spin at maximum speed with speed mode
 * You board might have phases/hall wires mapped in a different way, check [firmware compatibility section](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility#toolbox-troubleshooting)
 <br>
 
