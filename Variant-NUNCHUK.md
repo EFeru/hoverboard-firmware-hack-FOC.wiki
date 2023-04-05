@@ -12,8 +12,12 @@ This variant can be used with Wii Nunchuk (not the Wiimote).<br>
 Recommendation: Nunchuk Breakout Board https://github.com/Jan--Henrik/hoverboard-breakout
 
 ## :gear: Configuration/Parameters
-Voltage [Control Mode](https://github.com/EFeru/hoverboard-firmware-hack-FOC#foc-firmware) is used by default.<br>
-A smoother FILTER, a lower SPEED_COEFFICIENT and a negative STEER_COEFFICIENT are used by default for this variant.<br>
+Default settings for this variant are:
+* Voltage [Control Mode](https://github.com/EFeru/hoverboard-firmware-hack-FOC#foc-firmware)
+* A smoother FILTER so more control lag
+* A lower SPEED_COEFFICIENT so lower maximum throttle
+* A negative STEER_COEFFICIENT so steering is reversed
+
 Please check the [parameters](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Parameters) that are common to all the variants.
 
 ## :control_knobs: Calibration:
