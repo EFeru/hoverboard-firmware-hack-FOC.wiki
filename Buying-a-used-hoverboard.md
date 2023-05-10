@@ -2,7 +2,7 @@
 ### Compatibility with the firmware
 It's very hard to know if an hoverboard has a controller supported by this firmware, there are too many brands/models.<br>
 Usually the older models have single/mainboards.<br>
-You can ask the seller to open the hoverboard and send you a pictures, but he will most probably accept only if the hoverboard is defective.<br>
+You can ask the seller to open the hoverboard and send you pictures, but he will most probably accept only if the hoverboard is defective.<br>
 Ask him what's the chip model/brand to verify if it's [compatible](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility#mainboard) with this firmware.
 
 ### The hoverboard turns ON
