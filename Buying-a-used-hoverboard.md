@@ -14,7 +14,6 @@ If the hoverboard turns OFF, the battery has probably lost too much capacity and
 Most of the time the battery is defective.<br>
 If the charger is still available, try to turn the hoverboard on while it's plugged, this will prove the controller is still working.<br>
 
-### Motors
 Make the wheels spin manually:
 * if you feel wheels are cogging, 2 mosfets of the same phase are probably shorted, you will have to replace it. The gate drivers could also be damaged
 * if the wheels are not spinning at all, it was exposed to water/humidity, you can through it away 
