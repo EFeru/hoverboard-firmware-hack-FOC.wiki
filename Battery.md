@@ -61,7 +61,7 @@ You can turn off the battery dead power off with BAT_DEAD_ENABLE parameter for d
 <br>
 
 If the board turns off without the melody, the BMS is shutting the power off
-* You are drawing too much current which triggers the over-discharge protection of your BMW. You can limit the [current](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Setup-current-and-speed-limits#current-limit) but you will reduce the power
+* You are drawing too much current which triggers the over-discharge protection of your BMS. You can limit the [current](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Setup-current-and-speed-limits#current-limit) but you will reduce the power
 * It can happen if your battery is fully charged and too much current is flowing back (regenerative braking), it can trigger overcharge protection of your BMS
 * When using phase advance/field weakening and braking, a voltage higher than the battery voltage can flow back to the battery and trigger the over-voltage protection of your BMS 
 You will have to unplug the battery and plug it again
