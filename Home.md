@@ -1,6 +1,7 @@
 Welcome to the Hoverboard FOC Firmware wiki!
 
 # Getting started
+* [Buying a used hoverboard](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Buying-a-used-hoverboard)
 * [Is your board compatible with this firmware?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Firmware-Compatibility)
 * [What wheels/motors are supported?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Hoverboard-Wheels)
 * [How to unlock the MCU?](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/How-to-Unlock-MCU-Flash)
