@@ -16,7 +16,7 @@ If the charger is still available, try to turn the hoverboard on while it's plug
 
 Make the wheels spin manually:
 * if you feel wheels are cogging, 2 mosfets of the same phase are probably shorted, you will have to replace it. The gate drivers could also be damaged
-* if the wheels are not spinning at all, it was exposed to water/humidity, you can through it away 
+* if the wheels are not spinning at all, it was exposed to water/humidity, you can throw it away.
 
 
 
