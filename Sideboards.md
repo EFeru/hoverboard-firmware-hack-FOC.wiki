@@ -1,8 +1,8 @@
-2 custom firmware are available for flashing the sideboards that are coming with the hoverboard mainboards.<br>
+2 custom firmwares are available for flashing the sideboards that are coming with the hoverboard mainboards.<br>
 <img src="https://github.com/EFeru/hoverboard-sideboard-hack-GD/blob/main/docs/pictures/sideboard_pinout.png" width="400">
 <img src="https://github.com/EFeru/hoverboard-sideboard-hack-STM/blob/main/docs/pictures/sideboard_pinout.png" width="400">
 
-Those boards handle:
+Those sideboards handle:
 * Leds to show battery status for any variant except the transpotter variant
 * Optical sensors that can let you turn on/off some of the features (e.g. [Hovercar variant](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Variant-HOVERCAR#features) )
 * RC receiver with iBUS protocol can be connected to the AUX serial Rx pin ([Hovercar variant](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Variant-HOVERCAR))
