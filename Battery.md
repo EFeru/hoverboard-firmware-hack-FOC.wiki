@@ -1,4 +1,4 @@
-Most of the Hoverboard mainboards use a 10S2P LIPO Batteries (36v Nominal - 42v Charged ).<br>
+Most of the Hoverboard mainboards use a 10S2P LIPO Battery (36v Nominal - 42v Charged ).<br>
 If you want to use a battery with less or more cells in series, change BAT_CELLS parameter in [config.h](https://github.com/EmanuelFeru/hoverboard-firmware-hack-FOC/blob/master/Inc/config.h) (10 by default).<br>
 
 ## Maximum voltage 
