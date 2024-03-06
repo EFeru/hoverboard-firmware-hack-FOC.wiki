@@ -76,7 +76,9 @@ For split boards with a STM32F130C8T6, GD32F130C8T6 or GD32F130C6T6 chip, please
 For split boards with a GD32F103C8T6, please check following [Firmware](https://github.com/JohMah/Hoverboard-JC2015.7.31.V2.0-Hack)<br>
 
 <img src="https://user-images.githubusercontent.com/3137332/43365339-733124a0-9323-11e8-897e-572af14a56d6.jpg" width="300"><br>
+For split boards with a MM32SPIN05/06/25, please check following [Firmware](https://github.com/AILIFE4798/Hoverboard-Firmware-Hack-Gen2.x-MM32)<br>
 
+<img src="https://github.com/EFeru/hoverboard-firmware-hack-FOC/assets/142502122/7b4061b9-91ce-4163-917d-81c01e4ccb24" width="600"><br>
 For split boards with a GD32F130K6 chip, please check the progress on following [repository](https://github.com/JRomainG/GD32F130K6-hoverboard-hack).<br>
 
 <img src="https://github.com/JRomainG/GD32F130K6-hoverboard-hack/blob/master/images/sideboard.jpg" width="500">
