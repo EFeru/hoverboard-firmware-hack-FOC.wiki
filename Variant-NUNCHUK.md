@@ -29,5 +29,6 @@ If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hac
 * On some boards the wire colors might differ, try switching blue and green cable
 * Keep cable short, use shielded cable, use ferrits, stabilize voltage in nunchuk
 * It could be the chip's ports are defective, or the 101 smd resistors are either missing or have a too high resistance: do you have another board to try with ? This will help understand wether the problem is the board or the nunchuk
+* If you have added capacitors for PWM/PPM, remove it
 
 
