@@ -72,3 +72,4 @@ If the board is [beeping](https://github.com/EmanuelFeru/hoverboard-firmware-hac
 * On some boards the wire colors might differ, try switching blue and green wires
 * Your Arduino TX/RX might not be working, you can verify that by trying with and FTDI and the Web tool to confirm the mainboard/firmware is not the issue
 * You might have to reduce the baud rate if you use software serial on the Arduino
+* If you have added capacitors for PWM/PPM, remove it
