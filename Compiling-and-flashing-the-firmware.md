@@ -100,6 +100,7 @@ If you have set default_envs in [platformio.ini](/platformio.ini) you can ommit 
 
 ### Troubleshooting
 If you cannot flash the firmware:
+- Make sure you have the latest firmware on the st-link
 - If the LED on the ST-Link is blinking, the driver installation probably didn't go well
 - Make sure you properly soldered the headers/wires, good contact is mandatory to maintain proper connection during a few seconds for successfully flashing of the chip
 - Make sure your ST-Link dongle pins are real, by sliding the plastic cover and checking on the ST-Link board itself. An example can be seen [here](https://youtu.be/XWh8yJ_p0HA?t=60)
