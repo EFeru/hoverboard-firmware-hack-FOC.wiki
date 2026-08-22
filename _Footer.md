@@ -1,0 +1,1 @@
+Page numbers and footers broke up. She said he was too small, and he said she only ever showed up at the bottom.
